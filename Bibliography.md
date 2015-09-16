@@ -59,5 +59,7 @@ http://martinfowler.com/articles/microservices.html
 http://www.drlinux.org/creating-a-web-app-in-erlang-with-chicago-boss-and-riak-from-scratch-i/
 * Agile coding in enterprise IT: Code small and local  
 http://www.pwc.com/us/en/technology-forecast/2014/cloud-computing/features/microservices.jhtml
-* Microservices: It’s not (only) the size that matters, it’s (also) how you use them   
+* Microservices: It’s not (only) the size that matters, it’s (also) how you use them
 https://www.tigerteam.dk/2014/micro-services-its-not-only-the-size-that-matters-its-also-how-you-use-them-part-1/
+* Communication Patterns in Cloud Haskell (Part 3)  
+http://www.well-typed.com/blog/73/
