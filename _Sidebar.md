@@ -1,5 +1,6 @@
 #### Contents
 * [[Home]]
-* [[Notes]]
 * [[Solaris topic]]
+* [[Roadmap]]
+* [[Meeting minutes]]
 * [[Bibliography]]

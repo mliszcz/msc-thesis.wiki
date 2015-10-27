@@ -2,6 +2,7 @@ Welcome to the msc-thesis wiki!
 
 #### Contents
 * [[Home]]
-* [[Notes]]
 * [[Solaris topic]]
+* [[Roadmap]]
+* [[Meeting minutes]]
 * [[Bibliography]]
